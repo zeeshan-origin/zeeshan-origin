@@ -2,7 +2,7 @@
 <h3 align="center">Backend Developer (Django/DRF) · DevOps Enthusiast · AI & ML Student</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2E9EF7&center=true&vCenter=true&width=600&lines=Building+scalable+Django+APIs;Automating+with+Docker+%26+Kubernetes;Shipping+multi-tenant+backend+systems;Always+learning+something+new" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2E9EF7&center=true&vCenter=true&width=600&lines=Building+scalable+Django+APIs;Automating+deployments+with+Docker;Shipping+multi-tenant+backend+systems;Always+learning+something+new" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -16,9 +16,9 @@
 ### 🚀 About Me
 
 - 🔭 Backend developer building **multi-tenant Django REST Framework platforms** for client and internship projects
-- ⚙️ Deep into **DevOps** — Docker, Kubernetes, Nginx, and Linux system internals on my daily-driver Ubuntu box
+- ⚙️ Deep into **DevOps** — Docker, Nginx, and Linux system internals on my daily-driver Ubuntu box
 - 🧠 AI/ML student with hands-on coursework in applied ML for finance
-- 🌱 Currently exploring **agentic coding workflows** (Continue.dev + local/cloud model providers) and modern frontend (React/Next.js)
+- 🌱 Currently exploring **agentic coding workflows** (Continue.dev + local/cloud model providers)
 - 💬 Ask me about async task pipelines (Celery), multi-tenant architecture, or nginx/DNS troubleshooting
 - ⚡ Fun fact: AI isn't a threat to me — it's my tool, not my replacement
 
@@ -44,20 +44,10 @@
 #### Cloud & DevOps
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat&logo=nginx&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat&logo=ubuntu&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
-
-#### Frontend (Exploring)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat&logo=threedotjs&logoColor=white)
 
 #### AI / ML
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
@@ -89,11 +79,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=zeeshan-origin&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=zeeshan-origin&theme=tokyo-night&hide_border=true" alt="Activity Graph" />
+  <img src="https://streak-stats.demolab.com?user=zeeshan-origin&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
 ---
